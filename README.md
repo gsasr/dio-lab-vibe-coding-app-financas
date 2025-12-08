@@ -1,8 +1,18 @@
-# 💸 App de Finanças Pessoais com Vibe Coding - Gabriel Santa Rosa (Bootcamp Caixa - Inteligência Artificial na Prática)
 
-PRD refinado no Copilot
+```markdown
+# 💸 App de Finanças Pessoais com Vibe Coding  
+Gabriel Santa Rosa (Bootcamp Caixa - Inteligência Artificial na Prática)
+
+---
+
+## Projeto
+Projeto desenvolvido como desafio de Vibe Coding utilizando Copilot e Lovable.  
+A proposta foi criar um app de organização financeira utilizando linguagem natural.
+
+---
+
+## PRD refinado no Copilot
 ```txt
-
 # PRD - Aplicativo de Organização de Finanças Pessoais
 
 Me ajude a refinar o PRD (Product Requirements Document)abaixo, que será usado no lovable. A solução deve seguir um design universal, garantindo uma ótima experiência aos usuários. Deve ter a opção de dark mode e light mode. Prefira uma estética minimalista. Como resposta, me mande o PRD revisado e resuma de forma didática os conceitos de vibe coding, PRD e design universal pois ainda estou aprendendo. O PRD deve ser enviado como um sniper.txt, pois irei copiá-lo. Utilize apenas markdown simples. Nada de emojis ou outras formatações.
@@ -35,14 +45,15 @@ Indivíduos que desejam iniciar o controle de suas finanças pessoais de forma p
   - Esboço de validação inicial: Testes com usuários iniciantes, coleta de feedback sobre clareza das interações e usabilidade.  
 - Linguagem acessível e educativa em português, para facilitar a adoção por diferentes perfis de usuários.
 # Contexto
-
 ```
 
-Interações com o Lovable:
+---
 
-{PRD} enviado diretamente no chat do lovable.
+## Interações com o Lovable
+{PRD} enviado diretamente no chat do lovable.  
 
-Resultado final do lovable: https://id-preview--a1646432-a6a7-4959-af89-754737ddec86.lovable.app/
+**Resultado final do lovable:**  
+https://id-preview--a1646432-a6a7-4959-af89-754737ddec86.lovable.app/
 
 <img width="2879" height="1557" alt="image" src="https://github.com/user-attachments/assets/1fe8b9ed-769b-49e4-9ae8-2b545c7c6965" />
 
@@ -50,48 +61,57 @@ Resultado final do lovable: https://id-preview--a1646432-a6a7-4959-af89-754737dd
 
 <img width="2876" height="1555" alt="image" src="https://github.com/user-attachments/assets/5a9393d3-a0cb-40aa-80b5-a6c7e0d2a131" />
 
-# Funcionalidades do FinChat
+---
 
-FinChat é um assistente financeiro pessoal que ajuda os usuários a organizarem suas finanças de forma simples, conversacional e acessível. Abaixo estão as principais funcionalidades do aplicativo:
+## Funcionalidades do FinChat
+FinChat é um assistente financeiro pessoal que ajuda os usuários a organizarem suas finanças de forma simples, conversacional e acessível.  
 
-## 1. Assistente via Chat
-- Registro de gastos em linguagem natural.
-- Sugestões rápidas com botões inteligentes.
-- Respostas educativas e personalizadas.
+### 1. Assistente via Chat
+- Registro de gastos em linguagem natural.  
+- Sugestões rápidas com botões inteligentes.  
+- Respostas educativas e personalizadas.  
 
-## 2. Dashboard Financeiro
-- Visão geral de receitas, despesas e saldo.
-- Exibição de metas financeiras com progresso visual.
-- Lista de transações recentes com data, categoria e valor.
+### 2. Dashboard Financeiro
+- Visão geral de receitas, despesas e saldo.  
+- Exibição de metas financeiras com progresso visual.  
+- Lista de transações recentes com data, categoria e valor.  
 
-## 3. Relatórios Interativos
-- Gráfico de pizza com distribuição de gastos por categoria.
-- Gráfico de barras com gastos diários da semana.
-- Detalhamento por categoria com valores totais.
+### 3. Relatórios Interativos
+- Gráfico de pizza com distribuição de gastos por categoria.  
+- Gráfico de barras com gastos diários da semana.  
+- Detalhamento por categoria com valores totais.  
 
-## 4. Metas Financeiras
-- Criação de objetivos como reserva de emergência ou compras específicas.
-- Acompanhamento do progresso com indicadores visuais.
+### 4. Metas Financeiras
+- Criação de objetivos como reserva de emergência ou compras específicas.  
+- Acompanhamento do progresso com indicadores visuais.  
 
-## 5. Classificação Automática
-- Identificação inteligente de categorias como alimentação, moradia, lazer e transporte.
-- Organização automática dos registros para facilitar análise.
+### 5. Classificação Automática
+- Identificação inteligente de categorias como alimentação, moradia, lazer e transporte.  
+- Organização automática dos registros para facilitar análise.  
 
-## 6. Alternância de Tema
-- Suporte a dark mode e light mode.
-- Alternância rápida para conforto visual.
+### 6. Alternância de Tema
+- Suporte a dark mode e light mode.  
+- Alternância rápida para conforto visual.  
 
-## 7. Design Universal
-- Interface minimalista e acessível.
-- Navegação intuitiva e inclusiva para diferentes perfis de usuários.
+### 7. Design Universal
+- Interface minimalista e acessível.  
+- Navegação intuitiva e inclusiva para diferentes perfis de usuários.  
+
+---
 
 ## Reflexão
 
-### O que fucninou bem?
-Com o refinamento do copilot e as dicas do instrutor, O PRD gerado foi bastante assertivo. Com uma interção no lovable, o app foi cirado sem necessidade de ajustes e restaram 2,3 créditos do dia.
+### O que funcionou bem?
+Com o refinamento do Copilot e as dicas do instrutor, o PRD gerado foi bastante assertivo.  
+Com uma interação no Lovable, o app foi criado sem necessidade de ajustes e restaram 2,3 créditos do dia.  
 
-### O que não funcionou como o esperado?  
-Mesmo com a restrição de interações com o lovable, limitada a 5 créditos diariamente, entendo que o resultado foi dentro do esperado. Com um interação consumuindo 2,7 créditos a plataforma entregou aquilo que foi solicitado.
+### O que não funcionou como o esperado?
+Mesmo com a restrição de interações com o Lovable, limitada a 5 créditos diariamente, entendo que o resultado foi dentro do esperado.  
+Com uma interação consumindo 2,7 créditos, a plataforma entregou aquilo que foi solicitado.  
 
 ### O que aprendeu sobre conversar com IAs?
-Aprendi a estruturar meus pedidos com clareza, contexto e intenção, o que torna as respostas da IA muito mais precisas. Passei a incluir restrições, público, tom e formato para orientar melhor cada entrega. Hoje uso a IA como parceira de raciocínio, validando ideias e refinando soluções de forma colaborativa.
+Aprendi a estruturar meus pedidos com clareza, contexto e intenção, o que torna as respostas da IA muito mais precisas.  
+Passei a incluir restrições, público, tom e formato para orientar melhor cada entrega.  
+Hoje uso a IA como parceira de raciocínio, validando ideias e refinando soluções de forma colaborativa.
+```
+

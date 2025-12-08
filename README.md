@@ -1,89 +1,97 @@
-# 💸 App de Organização de Finanças Pessoais com Vibe Coding
+# 💸 App de Finanças Pessoais com Vibe Coding - Gabriel Santa Rosa (Bootcamp Caixa - Inteligência Artificial na Prática)
 
-Aprenda a **criar soluções com IA** de forma criativa, guiando ferramentas como o **Copilot** e o **Lovable** com uma comunicação simples e natural. O foco é desenvolver o conceito de um **App de Organização de Finanças Pessoais**, mas, acima de tudo, aprender o **jeito Vibe de programar com IA**.
-
-## ✨ O que é Vibe Coding
-
-**Vibe Coding** é uma forma leve e criativa de desenvolver com IA, baseada em **conversas naturais e bem estruturadas**. Você não precisa escrever código linha por linha. Em vez disso, aprende a **guiar a IA** descrevendo suas ideias de forma clara, com **intenção e contexto**. Em outras palavras:
-
-> Você mostra a vibe da sua ideia e a IA transforma em solução (ou em um caminho para ela).
-
-## 🎯 Desafio
-
-Problema: Muitas pessoas não conseguem manter um controle financeiro porque os aplicativos exigem muita entrada de dados manual, e a criação de orçamentos é vista como algo tedioso. 
-
-Precisamos de uma solução que permita **controlar as finanças por meio de uma conversa simples**, com **agentes de IA** capazes de criar **planos de economia personalizados e automatizados**. Você deve utilizar as ideias de **Vibe Coding** e **MVP (Produto Mínimo Viável)** para desenvolver o **conceito de um aplicativo** que resolva o problema citado.
-
-> [!IMPORTANT]
-> Você **não precisa construir o código**! O foco está em **usar a IA como sua parceira criativa**, transformando boas ideias e prompts em conceitos funcionais que simulam um produto real.
-
-## 🪄 Etapas do Desafio
-
-### 1. Saber o que Pedir é a Chave! Otimize seus Prompts!
-
-Antes de pedir para a IA "criar um app", é importante definir com clareza o que você quer construir e por quê. Para isso, você vai criar um **PRD (Product Requirements Document)** simplificado, uma especificação que serve como _briefing_ para a IA entender sua ideia.
-
-Um bom PRD deve descrever o problema, quem será beneficiado, as principais funcionalidades e o que você espera que a IA entregue. Use o modelo abaixo como ponto de partida e adapte conforme o seu estilo:
-
+PRD refinado no Copilot
 ```txt
+
+# PRD - Aplicativo de Organização de Finanças Pessoais
+
+Me ajude a refinar o PRD (Product Requirements Document)abaixo, que será usado no lovable. A solução deve seguir um design universal, garantindo uma ótima experiência aos usuários. Deve ter a opção de dark mode e light mode. Prefira uma estética minimalista. Como resposta, me mande o PRD revisado e resuma de forma didática os conceitos de vibe coding, PRD e design universal pois ainda estou aprendendo. O PRD deve ser enviado como um sniper.txt, pois irei copiá-lo. Utilize apenas markdown simples. Nada de emojis ou outras formatações.
+
+## Contexto
+O aplicativo tem como objetivo simplificar o controle financeiro por meio de interações em linguagem natural.  
+A experiência será baseada em conversas, evitando formulários complexos e planilhas manuais.  
+O design seguirá princípios de universalidade, oferecendo acessibilidade, estética minimalista e suporte a dark mode e light mode.
+
+## Problema
+Usuários desistem de controlar seus gastos porque os aplicativos atuais exigem muita entrada manual e oferecem pouca personalização.  
+A solução proposta busca reduzir fricções, tornando o processo mais intuitivo e personalizado.
+
+## Público-Alvo
+Indivíduos que desejam iniciar o controle de suas finanças pessoais de forma prática e acessível, especialmente iniciantes sem experiência prévia em aplicativos financeiros.
+
+## Funcionalidades-Chave
+1. Registro de gastos via chat em linguagem natural.  
+2. Classificação automática das transações.  
+3. Definição e acompanhamento de metas financeiras.  
+4. Recomendações de economia fornecidas pelo “Agente Financeiro”.  
+5. Relatórios simples, personalizados e fáceis de interpretar.  
+6. Alternância entre dark mode e light mode.  
+7. Interface minimalista e acessível, seguindo princípios de design universal.
+
+## Entregável da IA
+- Plano de MVP com:
+  - Principais telas: Chat de interação, Dashboard de metas, Relatórios visuais.  
+  - Recursos necessários: Processamento de linguagem natural, motor de categorização, sistema de recomendações, alternância de tema (dark/light).  
+  - Esboço de validação inicial: Testes com usuários iniciantes, coleta de feedback sobre clareza das interações e usabilidade.  
+- Linguagem acessível e educativa em português, para facilitar a adoção por diferentes perfis de usuários.
 # Contexto
-Quero criar um aplicativo de Organização de Finanças Pessoais que funcione por meio de conversas com o usuário.  
-A ideia é facilitar o controle financeiro de forma simples e natural, sem formulários manuais ou planilhas complexas.
 
-# Problema
-Muitas pessoas desistem de controlar seus gastos porque os apps atuais exigem muita entrada manual e pouca personalização.  
-Quero resolver isso com uma experiência de conversa e recomendações automáticas de economia.
-
-# Público-Alvo
-Pessoas que querem começar a organizar suas finanças de forma prática e sem complicação, principalmente iniciantes.
-
-# Funcionalidades-Chave
-1. Registrar gastos via chat em linguagem natural.  
-2. Classificar automaticamente as transações.  
-3. Definir e acompanhar metas financeiras.  
-4. Receber dicas de economia do “Agente Financeiro”.  
-5. Visualizar relatórios simples e personalizados.
-
-# Entregável da IA
-Gerar um plano de MVP com as principais telas, recursos necessários e um esboço de validação inicial.  
-Usar tom educativo e linguagem acessível, em português.
 ```
 
-Depois de preencher o modelo, use o Copilot Web para revisar e melhorar o seu prompt antes de ir ao Lovable. A ideia é lapidar o texto até que ele fique claro, direto e reflita exatamente a sua intenção.
+Interações com o Lovable:
 
-> [!TIP]
-> Pense no PRD/Prompt como “o briefing que a IA precisa para entender sua vibe”. Portanto, quanto mais claro e intencional for o texto, mais próximas do ideal serão as respostas da IA.
+{PRD} enviado diretamente no chat do lovable.
 
-### 2. Explorando o Lovable na Prática
+Resultado final do lovable: https://id-preview--a1646432-a6a7-4959-af89-754737ddec86.lovable.app/
 
-Com seu PRD pronto e revisado, é hora de colocar a IA em ação. Abra o Lovable, cole seu prompt completo e peça o plano inicial do MVP do seu aplicativo. Como o plano gratuito limita você a 5 interações por dia, seja estratégico:
-- Faça perguntas diretas e construtivas, como “crie o fluxo de telas com base nas funcionalidades listadas” ou “gere uma versão resumida do plano de MVP”;
-- Priorize clareza nas instruções para aproveitar ao máximo cada resposta;
+<img width="2879" height="1557" alt="image" src="https://github.com/user-attachments/assets/1fe8b9ed-769b-49e4-9ae8-2b545c7c6965" />
 
-Durante essa etapa, você pode orientar a IA para três entregas principais:
-1. Agente Financeiro: defina o comportamento e o tom de voz de um consultor financeiro pessoal, alinhado ao público e objetivo do app.
-2. Fluxo de Telas: peça à IA para gerar o fluxo conceitual de telas com base nas funcionalidades descritas no PRD, simulando a interação por conversa.
-3. Plano de MVP: solicite um resumo das 5 funcionalidades principais, dos recursos necessários e um plano de validação inicial (como medir se o app cumpre seu propósito).
+<img width="2872" height="1562" alt="image" src="https://github.com/user-attachments/assets/ac9a18a6-4ddb-4eb9-9f3e-0e821256bce1" />
 
-> [!TIP]
-> Se preferir, você pode fazer tudo com o **Copilot**. O importante é exercitar a habilidade de transformar intenções em instruções claras e testar os limites da IA como parceira criativa.
+<img width="2876" height="1555" alt="image" src="https://github.com/user-attachments/assets/5a9393d3-a0cb-40aa-80b5-a6c7e0d2a131" />
 
-### 3. Entregando o Desafio na DIO
+# Funcionalidades do FinChat
 
-Finalize seu projeto criando um **repositório no GitHub** (pode ser um **fork** deste).  
-No README do seu repositório, inclua:
+FinChat é um assistente financeiro pessoal que ajuda os usuários a organizarem suas finanças de forma simples, conversacional e acessível. Abaixo estão as principais funcionalidades do aplicativo:
 
-- Seu **prompt final** (PRD);  
-- Prints ou pequenos vídeos das interações com a IA;  
-- Um resumo do que o seu **App de Finanças Pessoais** faz;  
-- Uma breve **reflexão sobre o processo**:
-  - O que funcionou bem?  
-  - O que não funcionou como o esperado?  
-  - O que aprendeu sobre conversar com IAs?
+## 1. Assistente via Chat
+- Registro de gastos em linguagem natural.
+- Sugestões rápidas com botões inteligentes.
+- Respostas educativas e personalizadas.
 
-> [!TIP]
-> Publique seu repositório e compartilhe o link na plataforma da DIO! Sua entrega é a prova de que você domina o raciocínio de Vibe Coding, mesmo sem escrever uma única linha de código.
+## 2. Dashboard Financeiro
+- Visão geral de receitas, despesas e saldo.
+- Exibição de metas financeiras com progresso visual.
+- Lista de transações recentes com data, categoria e valor.
 
-## 💬 Conclusão
+## 3. Relatórios Interativos
+- Gráfico de pizza com distribuição de gastos por categoria.
+- Gráfico de barras com gastos diários da semana.
+- Detalhamento por categoria com valores totais.
 
-Vibe Coding é sobre clareza, curiosidade e criatividade, não sobre perfeição técnica. O verdadeiro objetivo aqui é aprender a pensar junto com a IA, transformando ideias em conceitos reais e enxergando a tecnologia como uma extensão do seu raciocínio criativo. Cada interação é um experimento, quanto mais clara for sua intenção, mais surpreendente será o resultado.
+## 4. Metas Financeiras
+- Criação de objetivos como reserva de emergência ou compras específicas.
+- Acompanhamento do progresso com indicadores visuais.
+
+## 5. Classificação Automática
+- Identificação inteligente de categorias como alimentação, moradia, lazer e transporte.
+- Organização automática dos registros para facilitar análise.
+
+## 6. Alternância de Tema
+- Suporte a dark mode e light mode.
+- Alternância rápida para conforto visual.
+
+## 7. Design Universal
+- Interface minimalista e acessível.
+- Navegação intuitiva e inclusiva para diferentes perfis de usuários.
+
+## Reflexão
+
+### O que fucninou bem?
+Com o refinamento do copilot e as dicas do instrutor, O PRD gerado foi bastante assertivo. Com uma interção no lovable, o app foi cirado sem necessidade de ajustes e restaram 2,3 créditos do dia.
+
+### O que não funcionou como o esperado?  
+Mesmo com a restrição de interações com o lovable, limitada a 5 créditos diariamente, entendo que o resultado foi dentro do esperado. Com um interação consumuindo 2,7 créditos a plataforma entregou aquilo que foi solicitado.
+
+### O que aprendeu sobre conversar com IAs?
+Aprendi a estruturar meus pedidos com clareza, contexto e intenção, o que torna as respostas da IA muito mais precisas. Passei a incluir restrições, público, tom e formato para orientar melhor cada entrega. Hoje uso a IA como parceira de raciocínio, validando ideias e refinando soluções de forma colaborativa.
